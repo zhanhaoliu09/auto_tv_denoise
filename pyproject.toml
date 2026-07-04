@@ -1,0 +1,24 @@
+[build-system]
+requires = ["poetry-core>=2"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "auto-tv-denoise"
+version = "0.1.0"
+description = "1D Total Variation denoising with automatic lambda hyperparameter estimation"
+readme = "README.md"
+license = "LICENSE"
+packages = [{ include = "denoise_tv" }]
+
+[tool.poetry.dependencies]
+python = ">=3.10"
+numpy = ">=1.21"
+scipy = ">=1.7"
+matplotlib = ">=3.4"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=7"
+pytest-cov = ">=4"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
